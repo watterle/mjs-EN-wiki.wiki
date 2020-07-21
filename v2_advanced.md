@@ -8,7 +8,7 @@ Resource packs, JS extensions, tools.
 
 ### Description
 
-It uses JSON language to describe the mod
+It uses JSON language to describe the mod.
 ### Metadata
 
 Shown below：
@@ -41,7 +41,13 @@ Only ID and version are mandatory. Full list here:
 
 ### Dependency
 
-MJS+ checks for dependencies before running
+MJS+ checks for dependencies before running. Example:
+```jsonc
+
+  "dependencies": {
+    "majsoul_plus": "^2.0.0" // 不建议使用，尚未完善
+  }
+```
 ### Load order
 
 MJS+ loads in order of selection, if there are conflicts, the latter overwrites the former.
@@ -55,8 +61,7 @@ Brief check order explanation：
 1. Check JSON Schema
 1. Check version
 
-If one doesn't pass, the mod isn't shown in MJS+
+If one doesn't pass, the mod isn't shown in MJS+.
 
-### Note
-
-Don't manually change `active.json`.
+### Load order
+The list of active mods and the order in which they load is in `active.json` file
