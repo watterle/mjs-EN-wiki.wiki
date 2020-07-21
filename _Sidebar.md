@@ -9,4 +9,4 @@
   - [Resourcepacks](https://github.com/watterle/mjs-EN-wiki/wiki/v2_resourcepack)
   - [Extensions](https://github.com/watterle/mjs-EN-wiki/wiki/v2_extension)
   - [Mods (adv)](https://github.com/watterle/mjs-EN-wiki/wiki/v2_advanced)
-  - [Extension（adv）](https://github.com/watterle/mjs-EN-wiki/wiki/v2_extension_advanced)
+
