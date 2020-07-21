@@ -2,7 +2,7 @@
 
 ## Why did a mod installation fail？
 
-1. Check the file extension is one of `*.mspm`,`*.mspe`,`*.mspt`
+1. Check the file extension is one of `*.mspr`,`*.mspe`,`*.mspt`
 2. Check there are only english characters in the name
 3. Check that name isn't too long
 
@@ -17,7 +17,7 @@ Cache is built on your requests to the server, so if you don't need some resourc
 
 ## Why doesn't MJS+ save the login informations？
 MJS+ will automatically build a proxy server to facilitate the loading of the local cache. By default the 8887 port is used as the proxy server port. If it's occupied it will use another port, but you will lose automatic login.
-If login info aren't saved, prevent other softwares from using 8887 port.
+If login info aren't saved, prevent other software from using 8887 port.
 
 ## Black screen？
 
