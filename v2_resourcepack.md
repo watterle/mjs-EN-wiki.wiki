@@ -1,7 +1,6 @@
 # Resource Pack
 
-For an overview, read this article. For more details, check [here](v2_resourcepack_advanced).
-
+For an overview, read this article.
 Resource packs replace files in the `static/v0.5.1.w` folders with user-chosen ones.
 
 ## Format
