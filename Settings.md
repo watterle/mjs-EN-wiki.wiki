@@ -12,7 +12,7 @@ Enter the settings from the left panel. Press the floppy-disk button to save the
 #### Update
 - Get pre-releases: notify when pre-releases are published
 #### User Data
-- Server to play: 0 China, 1 Japan, 2 EN
+- Server to play: 0=China, 1=Japan, 2=EN
 - Use http server: if you have certificate errors
 #### Window
 - Use Kiosk mode instead of native full-screen mode: start MJS+ with [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software)
