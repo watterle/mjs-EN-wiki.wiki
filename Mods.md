@@ -14,11 +14,11 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 
 > **Warning** Don't change contents directly in /static
 
-- Extensions
+- Extensions (can run JS)
   - `Majsoul Plus/extension`
-- Resource Packs
+- Resource Packs (can't run JS)
   - `Majsoul Plus/resourcepack`
-- Tools
+- Tools (works outside MJS)
   - `Majsoul Plus/tool`
 
 > **Note：**  Folder will be in `%appdata%/Majsoul Plus` for Windows users, while in `.config/Majsoul Plus` for Linux users.
@@ -57,6 +57,6 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 ## Test
 
 Open MJS+, your mod should be there in the right tab if you worked correctly. Switch it on and start the game.
-If you encounter no problems, press `Edit` button, then the package one to export it into a `.mspe``.msrp`
+If you encounter no problems, press `Edit` button, then the package one to export it into a `.mspe` or`.msrp`
 ## JS help
 [Javascript guide](https://javascript.info/)
