@@ -10,4 +10,4 @@
 | Close   | `Alt+F4`                                             |
 | Developer tools | `Cmd+I` (macOS) / `Ctrl+I` (Windows / Linux)         |
 
-Note：Screenshot saved in `Pictures>Majsoul Plus`
+Note：Screenshots saved in `Pictures>Majsoul Plus`
