@@ -23,8 +23,8 @@ In the top right you can find 3 buttons:
 - Open mods folder
 - Install mod from package file
 - Edit
-  -Export mod as package
-  -Delete mod
+ -Export mod as package
+ -Delete mod
 
 ## Start the game
 
