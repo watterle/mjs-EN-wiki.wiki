@@ -45,7 +45,7 @@ MJS+ checks for dependencies before running. Example:
 ```jsonc
 
   "dependencies": {
-    "majsoul_plus": "^2.0.0" // 不建议使用，尚未完善
+    "majsoul_plus": "^2.0.0" // from 2.0.0 and up
   }
 ```
 ### Load order
