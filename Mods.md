@@ -25,7 +25,7 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 
 ## Create a new mod
 
-1. In the correct location (/extension , /resourcepack or /tool), create a  `mymod` folder；
+1. In the correct location (`/extension` or `/resourcepack`), create a  `mymod` folder；
 
 2. In the mod folder, create a `extension.json` or `resourcepack.json` ：
 
@@ -36,8 +36,8 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
   "author": ["anons"],      author name
   "description": "Replace hags with emperors. If you can find the missing yaku, say in thread.",        description
   "preview": "preview.png", preview image
-  "resourcepack": [
-    "extendRes/charactor/erjietang/bighead.png",  files to replace
+  "resourcepack": [         files to replace
+    "extendRes/charactor/erjietang/bighead.png", 
     "extendRes/charactor/erjietang/full.png"    
   ],
   "entry": "script.js"      script to run
@@ -47,6 +47,8 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 3. Default media folder is `assets`
 
 4. Only id and version are mandatory fields
+
+5. Use extensions if you have to run JS, use resource packs if you don't
 
 ## Tl;dr repo guide
 
@@ -60,7 +62,7 @@ Open MJS+, your mod should be there in the right tab if you worked correctly. Sw
 If you encounter no problems, press `Edit` button, then the package one to export it into a `.mspe` or`.msrp`
 
 ## Anon mods
-Look [here](https://repo.riichi.moe/pastebin/Majsoul-Plus-Guide.html), there are like 20-30 already done mods
+Look [here](https://repo.riichi.moe/pastebin/Majsoul-Plus-Guide.html), there are many already done mods
 
 ## JS help
 [Javascript guide](https://javascript.info/)
