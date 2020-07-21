@@ -1,7 +1,5 @@
 # Get started quickly
 
-Read this article to understand how to use MJS+
-
 ## First start
 
 ![屏幕截图 01](https://files.catbox.moe/1dcqin.png)
