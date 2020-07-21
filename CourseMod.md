@@ -1,10 +1,10 @@
 # Mods
 
-This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/majsoul-plus)』
+This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/majsoul-plus)
 
 ## Before
 
-- text editor
+- Text editor
 - [JSON knowledge](https://github.com/MajsoulPlus/majsoul-plus/wiki/JsonFormat)
 
 ## File structure
@@ -46,7 +46,7 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 
 3. Default media folder is `assets`
 
-4. Only id and name are mandatory fields
+4. Only id and version are mandatory fields
 
 ## Tl;dr repo guide
 
