@@ -25,7 +25,7 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 
 ## Create a new mod
 
-1. In the correct location, create a  `mymod` folder；
+1. In the correct location (/extension , /resourcepack or /tool), create a  `mymod` folder；
 
 2. In the mod folder, create a `extension.json` or `resourcepack.json` ：
 
