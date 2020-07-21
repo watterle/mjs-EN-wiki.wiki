@@ -15,7 +15,7 @@ Enter the settings from the left panel. Press the floppy-disk button to save the
 - Server to play: 0 China, 1 Japan, 2 EN
 - Use http server: if you have certificate errors
 #### Window
-- Use Kiosk mode instead of native full-screen mode: start MJS+ with kiosk mode
+- Use Kiosk mode instead of native full-screen mode: start MJS+ with [kiosk mode](https://en.wikipedia.org/wiki/Kiosk_software)
 - Re-open the launcher when the game closes
 - Launch game with borderless window: removes the title bar, press Alt+F4 to close the game
 - Render scale: reduce to improve fps and get blurry pics, increase to improve quality (max and default is 100%)
