@@ -4,7 +4,7 @@ Read this article to understand how to use MJS+
 
 ## First start
 
-![屏幕截图 01](https://github.com/iamapig120/simpad-ebay-imgs/blob/master/screenshot_01.png?raw=true)
+![屏幕截图 01](https://files.catbox.moe/1dcqin.png)
 
 On the first start, you'll find yourself on the Manager interface.
 On the left panel, there are mods and settings buttons. In the middle, there is the interface corrisponding to the left panel selected. In the bottom left, there is the network status (server, ping and connection). In the bottom right, the start button.
