@@ -6,7 +6,7 @@
   - [OBS](https://github.com/watterle/mjs-EN-wiki/wiki/OBS)
 - [FAQ](https://github.com/watterle/mjs-EN-wiki/wiki/FAQ)
 - [Mod Overview](https://github.com/watterle/mjs-EN-wiki/wiki/Mods)
-  - [Resourcepacks](https://github.com/watterle/mjs-EN-wiki/wiki/v2_resourcepack)
+  - [Resource packs](https://github.com/watterle/mjs-EN-wiki/wiki/v2_resourcepack)
   - [Extensions](https://github.com/watterle/mjs-EN-wiki/wiki/v2_extension)
   - [Mods (adv)](https://github.com/watterle/mjs-EN-wiki/wiki/v2_advanced)
 
