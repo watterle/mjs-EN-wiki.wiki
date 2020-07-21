@@ -1,6 +1,6 @@
 # Majsoul Plus
 
-A dedicated Mahjong Soul PC browser.
+Wiki translated from [here](https://github.com/MajsoulPlus/majsoul-plus/wiki)
 
 ## Description
 
