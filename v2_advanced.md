@@ -30,7 +30,7 @@ Only ID and version are mandatory. Full list here:
 | Field         | Format restriction            | Description                                                               |
 | ------------ | ------------------- | ------------------------------------------------------------------ |
 | id           | `/^[_a-zA-Z0-9]+$/` | mod name，**must be the same as folder name**                   |
-| version      | `semver`            | version of the mod (tl;dr x.x.x numbers) https://semver.org/ |
+| version      | `semver`            | version of the mod (tl;dr x.x.x numbers), [more](https://semver.org/) |
 | name         | none                  | mod name in mjs                                                             |
 | author       | none                  | author name，with `string[]` you can cite more                               |
 | description  | none                  | description                                                         |
