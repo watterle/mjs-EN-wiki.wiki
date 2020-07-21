@@ -20,9 +20,11 @@ The panels on the left are：
 ## Extension and resourcepack interfaces
 In the top right you can find 3 buttons:
 
-- Open folder
-- Install
-- Edit (either package for sharing or delete)
+- Open mods folder
+- Install mod from package file
+- Edit
+  -Export mod as package
+  -Delete mod
 
 ## Start the game
 
