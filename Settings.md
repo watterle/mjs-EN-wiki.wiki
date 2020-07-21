@@ -6,7 +6,7 @@ Enter the settings from the left panel. Press the floppy-disk button to save the
 
 #### Core
 - Disable GPU acceleration: not recommended, toggle if you have problems with GPU acceleration
-- Ignore WebGL GPU Blacklist
+- Ignore WebGL GPU Blacklist: check [here](https://www.khronos.org/webgl/wiki/BlacklistsAndWhitelists)
 - Enable GPU in-process (Windows/macOS): turning off the GPU hardware acceleration and disabling processes within the GPU may cause the problems with OBS acquisition. This option is enabled by default, and currently affects only Windows and macOS. For Linux users: if you have crash problems, try to install `libgl1-mesa-dri`, with the command: `apt install --no-install-recommends libgl1-mesa-dri`
 - Proxy Server address
 #### Update
