@@ -1,4 +1,4 @@
-- [Wiki home page](https://github.com/watterle/mjs-EN-wiki/wiki/QuickStart)
+- [Wiki home page](https://github.com/watterle/mjs-EN-wiki/wiki/Home)
 - [Quickstart](https://github.com/watterle/mjs-EN-wiki/wiki/QuickStart)
 - Important functions
   - [Settings](https://github.com/watterle/mjs-EN-wiki/wiki/Settings)
