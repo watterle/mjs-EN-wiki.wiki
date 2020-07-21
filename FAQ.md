@@ -2,16 +2,16 @@
 
 ## Why did a mod installation fail？
 
-1. Check the file extension is one of `*.mspr`,`*.mspe`,`*.mspt`
-2. Check there are only english characters in the name
+1. Check that the file extension is one of `*.mspr`,`*.mspe`,`*.mspt`
+2. Check that there are only english characters in the name
 3. Check that name isn't too long
 
 ## Will I get banned using MJS+？
 
 In principle it's no different from using any browser and there's no modification in the communication with MJS servers,
-thought it is no guarantee that Yostar won't ban you. 
+thought it is no guarantee that Yostar won't ban you. Unlikely (never happened) but possible. 
 
-## Why is the cache folder xx ？
+## Why are there xx in the cache folder？
 
 Cache is built on your requests to the server, so if you don't need some resource it won't build up.
 
@@ -28,4 +28,4 @@ If login info aren't saved, prevent other software from using 8887 port.
 
 1. MJS uses Laya engine, that produces a big system load；
 2. Plugins will occupy some RAM and CPU resources；
-3. Something about Electron
+3. Electron 
