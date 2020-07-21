@@ -28,4 +28,4 @@ If login info aren't saved, prevent other software from using 8887 port.
 
 1. MJS uses Laya engine, that produces a big system load；
 2. Plugins will occupy some RAM and CPU resources；
-3. Electron kernel dynamically requests many resources to ensure a working speed. (??)
+3. Something about Electron
