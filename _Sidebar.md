@@ -1,5 +1,5 @@
 - [Wiki home page](Home.md)
-- [Quickstart](https://github.com/MajsoulPlus/majsoul-plus/wiki/QuickStart)
+- [Quickstart](Quickstart.md)
 - Important functions
   - [Settings](https://github.com/MajsoulPlus/majsoul-plus/wiki/Settings)
   - [Shortcuts](https://github.com/MajsoulPlus/majsoul-plus/wiki/Shortcuts)
