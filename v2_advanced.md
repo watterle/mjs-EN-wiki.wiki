@@ -35,7 +35,7 @@ Only ID and version are mandatory. Full list here:
 | author       | none                  | author name，with `string[]` you can cite more                               |
 | description  | none                  | description                                                         |
 | preview      | none                  | Preview image, default is `preview.png` **（note：`1.x` for `jpg`）**          |
-| dependencies | 见下                | prevent it to run if it doesn't have the dependencies                                     |
+| dependencies | see below                | prevent it to run if it doesn't have the dependencies                                     |
 
 ### JSON 
 
