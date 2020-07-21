@@ -1,4 +1,4 @@
-# Shortcut
+# Shortcuts
 
 | Function       | Shortcut                                               |
 | ---------- | ---------------------------------------------------- |
@@ -10,4 +10,4 @@
 | Close   | `Alt+F4`                                             |
 | Developer tools | `Cmd+I` (macOS) / `Ctrl+I` (Windows / Linux)         |
 
-Note：Screenshots saved in `Pictures>Majsoul Plus`
+Note：Screenshots are saved in `Pictures>Majsoul Plus`
