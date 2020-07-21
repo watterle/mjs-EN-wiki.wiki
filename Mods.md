@@ -58,5 +58,9 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 
 Open MJS+, your mod should be there in the right tab if you worked correctly. Switch it on and start the game.
 If you encounter no problems, press `Edit` button, then the package one to export it into a `.mspe` or`.msrp`
+
+## Anon mods
+Look [here](https://repo.riichi.moe/pastebin/Majsoul-Plus-Guide.html), there are like 20-30 already done mods
+
 ## JS help
 [Javascript guide](https://javascript.info/)
