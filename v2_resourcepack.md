@@ -1,7 +1,6 @@
 # Resource Pack
 
-For an overview, read this article.
-Resource packs replace files in the `static/v0.5.1.w` folders with user-chosen ones.
+Resource packs replace files in the `/static` folders with custom chosen ones.
 
 ## Format
 
@@ -16,11 +15,11 @@ Resource pack format is shown below：
     - fileA.png
 ```
 
-resource_pack.json describes the mod, while `assets` folder contains the new files.
+resourcepack.json describes the mod, while `assets` folder contains the new files.
 
-## resource_pack.json
+## resourcepack.json
 
-Here is a sample of a `resource_pack.json`：
+Here is a sample of a `resourcepack.json`：
 
 ```jsonc
 {
