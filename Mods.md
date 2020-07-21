@@ -5,7 +5,7 @@ This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/ma
 ## Before
 
 - Text editor
-- [JSON knowledge](https://github.com/MajsoulPlus/majsoul-plus/wiki/JsonFormat)
+- JSON knowledge
 
 ## File structure
 
