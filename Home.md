@@ -17,7 +17,7 @@ MJS+, based on Electron, is an open source, cross-platform browser for Mahjong S
 
 ## Modding support
 
-MJS+ supports `*.mspr`、`*.mspe`、`*.mspt` format-specific extensions.
+MJS+ supports `*.mspr`, `*.mspe`, `*.mspt` format-specific extensions.
 Following are the default v1.12.0 mods.
 
 | Name             | Description                                                                                                                                                                                                                                                                                |
@@ -44,15 +44,14 @@ Following are the default v1.12.0 mods.
 
 ### Update
 
-MJS+ includes an automatic update check. You can enable the release type in "Settings"->"Update".
-To update you can redownload from GitHub and overwrite the folder.
+MJS+ includes an automatic update check. You can pick the release type in "Settings"->"Update".
+To update you can re-download from GitHub and overwrite the folder.
 
-## Quickstart
+## Quick-start
 
 Read this to [get started](https://github.com/watterle/mjs-EN-wiki/wiki/QuickStart)
 
-## Other readings
-
+## Other important pages
 - [Shortcuts](https://github.com/watterle/mjs-EN-wiki/wiki/Shortcuts)
 - [FAQ](https://github.com/watterle/mjs-EN-wiki/wiki/FAQ)
 
