@@ -6,7 +6,7 @@
 
 Resource packs, JS extensions, tools.
 
-### Description
+### Description file
 
 It uses JSON language to describe the mod.
 ### Metadata
