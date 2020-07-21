@@ -2,7 +2,7 @@
 
 This page will teach you about mods for [MJS+](https://github.com/MajsoulPlus/majsoul-plus)
 
-## Before
+## Before starting
 
 - Text editor
 - JSON knowledge
