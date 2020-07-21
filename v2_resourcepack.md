@@ -55,4 +55,4 @@ Here is a sample of a `resource_pack.json`：
 
 ## What about scripts？
 
-Resourcepacks can't run javascript. That functionality is implemented in [extensions](v2_extension)。
+Resourcepacks can't run javascript. That functionality is implemented in [extensions](v2_extension).
