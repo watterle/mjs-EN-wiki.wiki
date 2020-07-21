@@ -4,12 +4,11 @@
 
 ### Mod types
 
-Resource packs, JS extensions, tool
-（请注意区分**拓展**和**扩展**，如果有想到什么名字概括这三个也可以 issue 提醒）
+Resource packs, JS extensions, tools.
 
 ### Description
 
-It uses JSOn language to describe the mod
+It uses JSON language to describe the mod
 ### Metadata
 
 Shown below：
@@ -32,10 +31,10 @@ Only ID and version are mandatory. Full list here:
 | ------------ | ------------------- | ------------------------------------------------------------------ |
 | id           | `/^[_a-zA-Z0-9]+$/` | mod name，**must be the same as folder name**                   |
 | version      | `semver`            | version of the mod (tl;dr x.x.x numbers) https://semver.org/ |
-| name         | 无                  | mod name in mjs                                                             |
-| author       | 无                  | author name，with `string[]` you can cite more                               |
-| description  | 无                  | description                                                         |
-| preview      | 无                  | Preview image, default is `preview.png` **（note：`1.x` for `jpg`）**          |
+| name         | none                  | mod name in mjs                                                             |
+| author       | none                  | author name，with `string[]` you can cite more                               |
+| description  | none                  | description                                                         |
+| preview      | none                  | Preview image, default is `preview.png` **（note：`1.x` for `jpg`）**          |
 | dependencies | 见下                | prevent it to run if it doesn't have the dependencies                                     |
 
 ### JSON 
