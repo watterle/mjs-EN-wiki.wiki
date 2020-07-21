@@ -62,7 +62,7 @@ Open MJS+, your mod should be there in the right tab if you worked correctly. Sw
 If you encounter no problems, press `Edit` button, then the package one to export it into a `.mspe` or`.msrp`
 
 ## Anon mods
-Look [here](https://repo.riichi.moe/pastebin/Majsoul-Plus-Guide.html), there are many already done mods
+Look [here](https://repo.riichi.moe/pastebin/Majsoul-Plus-Guide.html#mod-list), there are many already done mods
 
 ## JS help
 [Javascript guide](https://javascript.info/)
