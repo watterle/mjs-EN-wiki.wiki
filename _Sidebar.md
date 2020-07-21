@@ -1,6 +1,6 @@
 - [Wiki home page](https://github.com/watterle/mjs-EN-wiki/wiki/Home)
 - [Quickstart](https://github.com/watterle/mjs-EN-wiki/wiki/QuickStart)
-- Important functions
+- Important Settings
   - [Settings](https://github.com/watterle/mjs-EN-wiki/wiki/Settings)
   - [Shortcuts](https://github.com/watterle/mjs-EN-wiki/wiki/Shortcuts)
   - [OBS](https://github.com/watterle/mjs-EN-wiki/wiki/OBS)
