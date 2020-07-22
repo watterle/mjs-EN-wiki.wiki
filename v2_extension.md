@@ -33,3 +33,14 @@ fetch(`${document.location.href}majsoul_plus/extension/test/1.txt`).then(
   }
 )
 ```
+
+## Other fields
+These are for MJS+ v1.0, I don't know if they still work
+| Field                | Description                                 | Default |
+| --------------------- | ------------------------------------ | ------ |
+| nodeRequire           |        | false  |
+| document              |      | false  |
+| localStorage          |  | false  |
+| XMLHttpRequest        |                 | false  |
+| WebSocket             |           | false  |
+| writeableWindowObject |                  | false  |
